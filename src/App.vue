@@ -101,17 +101,22 @@ export default {
         {
           "slug": "002",
           "name": "메카니컬 L.O.V.E",
-          "status": "start"
+          "status": "success"
         },
+        {
+          "slug": "003",
+          "name": "메카 인 조선",
+          "status": "start"
+        },        
       ],
       "pilots": [
         {
           "callsign": "GOLDEN HOUR",
           "alias": "빅터 맥스웰 지킬",
           "code": "567158be-1qf5-49c2-77s7-ccf3a5975a96///GMS-MER-HAVENS-RING//NTY3MTU4YmUtMXFmNS00OWMyLTc3czctY2NmM2E1OTc1YTk2",
-          "corpro": "Horus",
-          "frame": "Balor",
-          "mech": "Stethoscope"
+          "corpro": "IPS-N",
+          "frame": "Zheng",
+          "mech": "Orthopaedic"
         },
         {
           "callsign": "Kensei",
@@ -125,33 +130,25 @@ export default {
           "callsign": "Old man",
           "alias": '도노반 오스틴',
           "code": "d456o-7n57-57-b76a-asd9n44o-00s4ti-75n///GMS-MER-HAVENS-RING//ZDQ1Nm8tN241Ny01Ny1iNzZhOW40NG8tMDBzNHRpLTc1bg==",
-          "corpro": "GMS",
-          "frame": "EVEREST",
-          "mech": "metalcoffin"
+          "corpro": "IPS-N",
+          "frame": "Drake",
+          "mech": "Warmonger"
         },
         {
           "callsign": "Friday",
           "alias": '드라이젠',
           "code": "6b09015a-c027-4130-a335-15a0142b6c07///GMS-MER-HAVENS-RING//NmIwOTAxNWEtYzAyNy00MTMwLWEzMzUtMTVhMDE0MmI2YzA3",
-          "corpro": "HA",
-          "frame": "Gilgamesh",
-          "mech": "JASON"
+          "corpro": "EM",
+          "frame": "Rōmulus/Remus",
+          "mech": "CHARLES"
         },
         {
           "callsign": "Winter",
           "alias": '에페스',
           "code": "6b09015a-c027-4130-a335-15a0142b6c07///GMS-MER-HAVENS-RING//NmIwOTAxNWEtYzAyNy00MTMwLWEzMzUtMTVhMDE0MmI2YzA3",
-          "corpro": "GMS",
-          "frame": "CHOMOLUNGMA",
-          "mech": "Schneewittchen"
-        },
-        {
-          "callsign": "BAZZ",
-          "alias": '카코파푸카',
-          "code": "a15a01-c02742b6c07-4130-a335-6b09015///GMS-MER-HAVENS-RING//YTE1YTAxLWMwMjc0MmI2YzA3LTQxMzAtYTMzNS02YjA5MDE1",
-          "corpro": "SSC",
-          "frame": "AMBER PHANTOM",
-          "mech": "Locusta"
+          "corpro": "HORUS",
+          "frame": "Goblin",
+          "mech": "Rapunzel"
         },
         {
           "callsign": "ARCHON",
