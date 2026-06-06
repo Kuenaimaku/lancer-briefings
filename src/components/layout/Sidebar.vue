@@ -17,6 +17,10 @@
 					<img src="/icons/pilot.svg" class="filter-icon"/>
 					<span>Pilotos</span>
 				</router-link>
+				<router-link class="clipped-bottom-right" to="/squads">
+					<img src="/icons/squad.svg" class="filter-icon"/>
+					<span>Pelotões</span>
+				</router-link>
 				<router-link class="clipped-bottom-right" to="/events">
 					<img src="/icons/events.svg" class="filter-icon"/>
 					<span>Logs</span>
