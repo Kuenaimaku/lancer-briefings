@@ -116,7 +116,7 @@ export default {
 			let filePromises = Object.keys(files).map(path => files[path]());
 			let fileContents = await Promise.all(filePromises);
 			fileContents.forEach(content => {
-				let pilotFromJson = JSON.parse(JSON.stringify(content));
+				let pilotFromJson = JSON.parse(JSON.stringify(content)).data;
 				// In case the pilot was added from a copy on compcon via sharecode, remove the "reference mark" symbol
 				pilotFromJson.name = pilotFromJson.name.replace("※", "");
 				pilotFromJson.callsign = pilotFromJson.callsign.replace("※", "");
@@ -126,7 +126,7 @@ export default {
 					...pilotFromVue,
 				};
 				this.pilots = [...this.pilots, pilot];
-				pilot.clocks.forEach(content => {
+				pilot.bond.clocks.forEach(content => {
 					let clock = {};
 					clock["type"] = `Pilot Project // ${pilot.callsign}`;
 					clock["result"] = "";
