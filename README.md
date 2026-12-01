@@ -10,6 +10,7 @@ Go over mission briefings within the LANCER Universe in style by showing your pl
 
 - Alkyama#2737 (discord) for the original [Figma Template](figma.com/community/file/983540597915480981) used as reference.
 - [VantaJS](https://www.vantajs.com/) for the slick 3d openGL backgrounds.
+- [DeepFold's Pixel Planet Generator](https://deep-fold.itch.io/pixel-planet-generator) for the planet in the header.
 
 ## Requirements
 
@@ -66,7 +67,7 @@ This folder holds all of the local image, audio and video assets.
 - `/events` - This is where the json for relevant mission or overarching story Clocks are held. You can add and configure clocks by adding or modifying json objects to the list.
 - `/LCPs` - This is where unzipped LCPs will be expected to be read from. I have kept an example of how to create a proper import via `wallflower-data`.
 - `/missions` - This is where the summaries of missions are held. The filename MUST match the `slug` property within the App's data.
-- `/pilots` - This is where the json of pilots (exported from Comp/Con) are held. Filenames MUST match the `callsign` property on pilots.
+- `/pilots` - This is where the json of pilots (exported from Comp/Con) are held. Filenames MUST match the `callsign` property on pilots. NOTE: mech is based on favorites, if not it selects the first available mech per pilot.
 - `/reserves` - This is where the json of reserves for the pilots are held. Any reserves on each individual pilot's exported data will also be added to the reserves.
 - `/info/general-config.json` - Edit this to change which mission loads initially, set the pilot information, and other ease-of-use options that have been introduced to modify how the site works. Below are the values you might have to change.
   - `initialSlug` - Controls what mission file is selected on startup. This MUST match the slug of a markdown file within the `/public/missions/` directory.
